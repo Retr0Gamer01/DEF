@@ -1,0 +1,9 @@
+{
+  "name": "sql-injection",
+  "version": "1.0.0",
+  "main": "app_vulnerable.js",
+  "scripts": {
+    "start": "node app_vulnerable.js",
+    "secure": "node app_secure.js"
+  }
+}
